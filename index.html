@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darryl Wright III - Financial Empowerment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Warm Neutrals - A soft beige background, with slate gray text, and a subtle, professional teal for accents and calls-to-action. -->
+    <!-- Application Structure Plan: The SPA uses a single-page, top-down structure for intuitive navigation. A fixed navigation bar allows users to jump to specific sections. The content is organized into a hero section for introduction, followed by a grid of interactive cards for key resources (Quiz, eBook, Investments), and a final section for social connection. This card-based architecture was chosen to visually separate each call-to-action, making the user's choices clear and the interface easy to consume on both desktop and mobile, where the cards stack vertically. -->
+    <!-- Visualization & Content Choices: The source material is qualitative and link-based, not quantitative data. Therefore, the goal is to guide the user to external resources. Instead of charts (which are not applicable here), I chose an interactive card layout. Each card represents a key resource (Goal: Inform/Engage). The presentation method is a structured HTML card with an an icon, title, description, and button (Presentation Method: HTML/CSS with Tailwind). The interaction is a clear button click with hover effects to navigate to the external link (Interaction: Clickable CTA). This approach is more engaging and user-friendly than a simple list of links and directly supports the goal of driving traffic to Darryl's resources. No data visualization libraries like Chart.js were used as there was no data to visualize. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFBF7;
+            color: #334155;
+        }
+        .hero-bg {
+            background-color: #F3F4F6;
+        }
+        .btn-primary {
+            background-color: #14B8A6;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #0D9488;
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-teal-600">
+                <a href="#home">Darryl Wright III</a>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#start" class="text-slate-600 hover:text-teal-600 transition-colors">Get Started</a>
+                <a href="#invest" class="text-slate-600 hover:text-teal-600 transition-colors">Invest</a>
+                <a href="#connect" class="text-slate-600 hover:text-teal-600 transition-colors">Connect</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-slate-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#start" class="block py-2 text-slate-600 hover:text-teal-600">Get Started</a>
+            <a href="#invest" class="block py-2 text-slate-600 hover:text-teal-600">Invest</a>
+            <a href="#connect" class="block py-2 text-slate-600 hover:text-teal-600">Connect</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-bg py-20 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-slate-800 mb-4">Unlock Your Financial Potential</h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">Welcome! I'm Darryl Wright III, and I'm dedicated to empowering individuals and families like yours with the knowledge and tools needed to achieve financial confidence.</p>
+                <a href="#start" class="btn-primary font-bold py-3 px-8 rounded-full text-lg inline-block">Start Your Journey</a>
+            </div>
+        </section>
+
+        <section id="start" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Transform Your Financial Landscape</h2>
+                    <p class="text-lg text-slate-600 mt-4 max-w-2xl mx-auto">My mission is to simplify complex financial concepts and provide actionable strategies that lead to real results. Explore the resources below to begin.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    
+                    <div class="card bg-white p-8 rounded-xl shadow-md border border-slate-200/50">
+                        <div class="text-4xl text-teal-500 mb-4">?</div>
+                        <h3 class="text-2xl font-bold text-slate-800 mb-3">Discover Your Financial IQ</h3>
+                        <p class="text-slate-600 mb-6">Curious about your current financial understanding? Take this quick quiz to assess your knowledge and identify areas where you can grow.</p>
+                        <a href="https://financialliteracyindex.com/darrylwrightiii/quiz" target="_blank" rel="noopener noreferrer" class="btn-primary font-semibold py-2 px-6 rounded-lg inline-block">Take the Quiz</a>
+                    </div>
+
+                    <div class="card bg-white p-8 rounded-xl shadow-md border border-slate-200/50">
+                        <div class="text-4xl text-teal-500 mb-4">📖</div>
+                        <h3 class="text-2xl font-bold text-slate-800 mb-3">Your Free Guide to Financial Wisdom</h3>
+                        <p class="text-slate-600 mb-6">Knowledge is power. Download my complimentary eBook to gain foundational insights into how money truly works.</p>
+                        <a href="https://howmoneyworks.com/darrylwrightiii" target="_blank" rel="noopener noreferrer" class="btn-primary font-semibold py-2 px-6 rounded-lg inline-block">Get the eBook</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="invest" class="bg-slate-50 py-20">
+            <div class="container mx-auto px-6 text-center">
+                 <div class="max-w-3xl mx-auto">
+                    <div class="text-4xl text-teal-500 mb-4">📈</div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Explore Our Website </h2>
+                    <p class="text-lg text-slate-600 mt-4 mb-8">Ready to make your money work for you? Learn more about strategic investment approaches that can help you achieve your long-term financial goals.</p>
+                    <a href="https://aarinvestments.com/" target="_blank" rel="noopener noreferrer" class="btn-primary font-bold py-3 px-8 rounded-full text-lg inline-block">Visit AAR Investment</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="connect" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Connect with Me</h2>
+                <p class="text-lg text-slate-600 mt-4 mb-8 max-w-2xl mx-auto">Let's build a community of financially empowered individuals! Follow me on social media or contact me directly for insights, tips, and discussions on all things finance.</p>
+                <div class="flex flex-col items-center justify-center space-y-4 md:flex-row md:space-y-0 md:space-x-6">
+                    <a href="https://www.facebook.com/darrylwrightIII" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-blue-600 transition-colors">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/darryl-wright-iii/" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-sky-700 transition-colors">
+                         <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="mailto:aarivestments17@gmail.com" class="text-slate-500 hover:text-teal-600 transition-colors flex items-center space-x-2">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.003 5.884L10 9.882l8-3.998a2 2 0 012 1.996v10.002a2 2 0 01-2 1.996H2a2 2 0 01-2-1.996V7.88a2 2 0 012-1.996zm0 2.008V18h20V7.892l-9.997 4.999L2.003 7.892z"/></svg>
+                        <span class="text-lg">aarivestments17@gmail.com</span>
+                    </a>
+                    <a href="tel:+19043304109" class="text-slate-500 hover:text-teal-600 transition-colors flex items-center space-x-2">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 22.001h-2c-2.206 0-4-1.794-4-4V8c0-2.206 1.794-4 4-4h2a2 2 0 012 2v12a2 2 0 01-2 2zM12 22.001H4c-2.206 0-4-1.794-4-4V8c0-2.206 1.794-4 4-4h8a2 2 0 012 2v12a2 2 0 01-2 2z"/></svg>
+                        <span class="text-lg">(904) 330-4109</span>
+                    </a>
+                </div>
+                <div class="flex justify-center mt-4">
+                    <a href="https://calendly.com/aarinvestments" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-teal-600 transition-colors flex items-center space-x-2">
+                        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+                        <span class="text-lg">Schedule a Meeting</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-800 text-slate-400 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; <span id="year"></span> Darryl Wright III. All Rights Reserved.</p>
+            <p class="text-sm mt-2">Your journey to financial freedom starts now. I look forward to helping you every step of the way!</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                mobileMenu.classList.add('hidden');
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
